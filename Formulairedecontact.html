@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+   <html lang="fr">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.7.0/remixicon.css">
+
+      <link rel="stylesheet" href="assets/css/formulaire.css">
+      <link rel="stylesheet" href="assets/css/styles.css">
+      
+
+      <title>La Pizzeria Du Sud|Formulaire</title>
+   </head>
+   <body>
+
+      <header class="header" id="header">
+        <nav class="nav container">
+           <a href="#" class="nav__logo">La Pizzeria Du Sud</a>
+           <div class="nav__menu" id="nav-menu">
+              <ul class="nav__list">
+                 <li class="nav__item">
+                    <a href="index.html" class="nav__link ">Accueil</a>
+                 </li>
+                 <li class="nav__item">
+                    <a href="Meilleurespizzas.html" class="nav__link">Meilleures Pizzas</a>
+                 </li>
+                 <li class="nav__item">
+                    <a href="Apropos.html" class="nav__link">A Propos</a>
+                 </li>
+                 <li class="nav__item">
+                    <a href="Lacarte.html" class="nav__link">La Carte</a>
+                 </li>
+                 <li class="nav__item">
+                    <a href="Formulairedecontact.html" class="nav__link active-link">Formulaire</a>
+                 </li>
+              </ul>
+
+              <div class="nav__close" id="nav-close">
+                 <i class="ri-close-line"></i>
+              </div>
+
+
+           </div>
+
+           <div class="nav__toggle" id="nav-toggle">
+              <i class="ri-menu-line"></i>
+           </div>
+
+        </nav>
+     </header>
+     
+       
+      <form action="traitement.php" method="POST">
+      
+        <div class="separation"></div>
+        
+        <div class="corps-formulaire">
+            <div class="gauche">
+                <div class="groupe">
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom" required><br><br>
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="groupe">
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" required><br><br>
+                    <i class="fas fa-envelope"></i>
+
+            </div>
+
+            <div class="droite">
+                <div class="groupe">
+                    <label for="message">Message :</label><br>
+                    <textarea id="message" name="message" rows="4" cols="50" required placeholder="Saisissez ici..."></textarea><br><br>
+                </div>
+            </div>
+
+            <div class="pied-formulaire">
+                <input type="submit" value="Envoyer">
+            </div>
+        </div>
+
+
+
+
+      </form>
+
+     
+
+      <a href="#" class="scrollup" id="scroll-up">
+        <i class="ri-arrow-up-line"></i>
+     </a>
+
+     <script src="assets/js/scrollreveal.min.js"></script>
+
+     <script src="assets/js/main.js"></script>
+   </body>
+</html>
